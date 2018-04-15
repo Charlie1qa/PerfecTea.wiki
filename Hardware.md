@@ -19,6 +19,11 @@ Below is the circuit schematic:
 
 ![Schematic ](https://github.com/Charlie1qa/PerfecTea/blob/master/img/Schematic.png?raw=true)
 # PCB
+Pictures of the PCB 
+![PCB Side](https://github.com/Charlie1qa/PerfecTea/blob/master/img/PCB_side.jpg?raw=true)
+
+![PCB Isometric](https://github.com/Charlie1qa/PerfecTea/blob/master/img/PCB_isometric.jpg?raw=true)
+
 # Chassis Design
 The chassis of PerfecTea can be made out of anything, in our case we chose to use Meccano for the structure. The design closely follows typical filter coffee designs. 
 ![Meccano Structure](https://camo.githubusercontent.com/c8b21d4816249d13daab67a5dc94724bf8a05328/68747470733a2f2f692e696d6775722e636f6d2f5557566b63584b2e6a7067)
