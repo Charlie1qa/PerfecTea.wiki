@@ -23,19 +23,23 @@ WE are using the I2C to for our real time clock to allow the realtime clock to m
 
 6. Low level implementation: kernel or userspace and why?
 
-Userspace as Qt was used to write the GUI
+Userspace as Qt was used to write the GUI.
 
 7. Data flow from hardware to GUI to output with data formats, latencies,
 processing and conversions.
 
-see wiki
+see wiki.
 
 8. Buffering of data: how many samples?
+
 
 9. How does the buffering impact on the realtime performance and how much
 latency is introduced?
 
+
 10. Postprocessing of data and how that introduces latencies / processor load?
+
+no classical postprocessing was necessary in the exaction of this project. 
 
 11. How many threads are needed and/or how can the load be distributed to
 allow a responsive application?
@@ -50,23 +54,30 @@ Qt creator was used to implement the GUI, 0.3s latency is our aim in order to ma
 13. Structure of the software in classes, associated unit tests to turn it into
 reliable software
 
-
+yes
 
 14. Team structure: which roles in a team of 3 and how equal contributions
 are guaranteed?
 * Karolis Borodicas: Software and GUI
-* Charlie Owens: Electronics 
-* Martin Cusack:
+* Charlie Owens: Electronics and Github
+* Martin Cusack: Mechanical and Wiki
 
 15. How much time is allocated to hard, software and debugging and how is
 this interleaved?
 
+each team member were responsible for their own parts the project and were trusted as mature individuals to allocate their own time
+
 16. Which version control software is used? How are releases / milestones
 done and numbered?
+
+Github was used to mange version control with only one branch used as the Project was not large enough to merit another branch.
 
 17. What is the release strategy / publication / publicity? How is that measured
 and deemed to be successful?
 
+We have a twitter account on which we publicise our release date
+
 18. Measurement of success of the application in the context of the problem
 given and evaluation of it.
 
+At the end of the day if you like our cup of tea we'll consider it a success.
