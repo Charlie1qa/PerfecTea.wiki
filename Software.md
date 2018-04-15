@@ -3,3 +3,6 @@ Overview
 Flow Diagram:
 ![alt text](https://i.imgur.com/Fow0LjU.png)
 
+The Flow diagram shows the overall structure of the code used and the interface paths which the user would follow as well as all of the Logic checks carried out by the system while it is in operation. The left of the Flow diagram describes the main operation of the system concerned with making a your perfect cup of tea. The right of the flow diagram is related to the ancillary operations of the PerfecTea system which include instructions and if you ever get lost while making your perfect cup of tea.
+
+In order to keep the date and time  settings as accurate as possible a real time clock is included in the system which will maintain timer continuity even if the PerfecTea system is disconnected from its main power source.The clock used is the DS1307  circuit. The instructions for integrating the real time clock can be found at: https://www.raspberrypi.org/forums/viewtopic.php?t=85683
