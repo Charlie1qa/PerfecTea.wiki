@@ -14,7 +14,7 @@ Real Time CLock
 
 * Circuit: Real time clock is working and in use
 
-*Code: The Real Time Clock is 
+* Code: The Real Time Clock is 
 
 GUI
 
