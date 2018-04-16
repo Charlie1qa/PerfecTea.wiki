@@ -6,19 +6,19 @@ Temperature Sensor
 
 Motor Control
 
-*Circuit: THE Motor control PCB was built and after some corrections ran completely
+* Circuit: THE Motor control PCB was built and after some corrections ran completely
 
-*Code: The code for the Motor controller is working and in use
+* Code: The code for the Motor controller is working and in use
 
 Real Time CLock
 
-*Circuit: Real time clock is working and in use
+* Circuit: Real time clock is working and in use
 
 *Code: The Real Time Clock is 
 
 GUI
 
-*Integration: The GUI is fully running capable of responding to touch screen stimuli.
+* Integration: The GUI is fully running capable of responding to touch screen stimuli.
 
 CAD
 
