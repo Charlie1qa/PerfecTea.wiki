@@ -21,6 +21,8 @@ WE are using the I2C to for our real time clock to allow the realtime clock to m
 
 5. How many channels?
 
+Single I2C channel and single 1 wire interface.
+
 6. Low level implementation: kernel or userspace and why?
 
 Userspace as Qt was used to write the GUI.
@@ -32,14 +34,16 @@ see wiki.
 
 8. Buffering of data: how many samples?
 
+Buffering not necessary as data trends are not analysed 
 
 9. How does the buffering impact on the realtime performance and how much
 latency is introduced?
 
+N/A
 
 10. Postprocessing of data and how that introduces latencies / processor load?
 
-no classical postprocessing was necessary in the exaction of this project. 
+no classical postprocessing was necessary in the execution of this project. 
 
 11. How many threads are needed and/or how can the load be distributed to
 allow a responsive application?
