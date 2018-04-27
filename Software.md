@@ -15,3 +15,10 @@ make
 sudo ./PerfecTea_GUI
 ```
 sudo command when launching is needed because of the program needing elevated privileges to set the date and time at the initial startup.
+
+To compile the motor scripts please install wiring pi and use the following command:
+```
+gcc -o NAME MOTORSCRIPTNAME.c -lwiringPi -lpthread
+```
+
+where NAME corresponds to either "up", "down", "zero" and MOTORSCRIPTNAME.c corresponds to either uppwm.c, downpwm.c, zeropwm.c respectively in PerfecTea/perfectea_gui/. Make sure the compiled scripts are in the same folder as the GUI.  
